@@ -1,0 +1,96 @@
+name: lint_python
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions: 
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint_python:
+    name: "Lint and code analysis"
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+    - name: Setup Micromamba
+      uses: mamba-org/setup-micromamba@f457c30a868e4760d3a6fcea5f25dc655b8edf39 # v3
+      with:
+        environment-name: lint
+        create-args: >-
+          python=3.14
+        cache-downloads: true
+
+    - name: Setup uv
+      uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      with:
+        enable-cache: true
+        cache-dependency-glob: "pyproject.toml"
+
+    - name: Install lint dependencies
+      shell: bash -el {0}
+      run: |
+        uv pip install --prefix "$CONDA_PREFIX" -e . --group lint
+        micromamba info
+        uv pip list --prefix "$CONDA_PREFIX"
+
+    - name: Spell check
+      shell: bash -el {0}
+      run: codespell --ignore-words-list="ba,trough,ue,Shepard" --skip="*demo.ipynb,./AUTHORS.md,./docs/changelog.rst"
+
+    - name: Formatting check on package
+      shell: bash -el {0}
+      run: ruff format --check librosa
+
+    - name: Formatting check on docs
+      shell: bash -el {0}
+      run: ruff format --check docs
+
+    - name: Formatting check on tests
+      shell: bash -el {0}
+      run: ruff format --check tests
+
+    - name: Formatting check on scripts
+      shell: bash -el {0}
+      run: ruff format --check scripts
+
+    - name: Linting check
+      shell: bash -el {0}
+      run: ruff check --output-format=github librosa
+
+    - name: Linting check on tests
+      shell: bash -el {0}
+      run: ruff check --output-format=github tests
+
+    - name: Linting check on docs
+      shell: bash -el {0}
+      run: ruff check --output-format=github docs
+
+    - name: Docstring formatting check  
+      shell: bash -el {0}
+      run: numpydoc lint librosa/*.py librosa/*/*.py
+    
+    - name: Type check package
+      shell: bash -el {0}
+      run: python -m mypy --pretty librosa
+
+    - name: Type check implementations (stubs hidden)
+      shell: bash -el {0}
+      run: python scripts/mypy_impl.py
+
+    - name: Check stubs against runtime
+      shell: bash -el {0}
+      run: python -m mypy.stubtest librosa --allowlist stubtest_allowlist.txt --mypy-config-file pyproject.toml
+    
+    - name: Type check tests
+      shell: bash -el {0}
+      run: python -m mypy --pretty tests
