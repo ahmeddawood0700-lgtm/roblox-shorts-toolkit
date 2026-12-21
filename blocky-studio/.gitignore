@@ -6,3 +6,5 @@ projects/*/final.json
 projects/*/sheet.json
 projects/*/storyboard.json
 lab/target/target_sheet.jpg
+projects/*/audio/
+__pycache__/

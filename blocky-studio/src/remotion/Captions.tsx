@@ -34,13 +34,14 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   let word: string | null = null;
   for (const c of captions) if (c.f <= frame) word = c.w; else break;
   if (!ready || word === null) return null;
-  const k = height / 960, size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * k;
+  // k places the baseline (a fraction of the height); ks sizes the text, so a tall 9:16 frame keeps 3:4-sized words
+  const k = height / 960, ks = Math.min(k, width / 720) * (height / width > 1.5 ? 1.1 : 1), size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * ks;
   const base: React.CSSProperties = {
     position: "absolute", left: 0, width, textAlign: "center", whiteSpace: "nowrap",
     top: CAPTION_TUNE.baseline * k - ASCENT * size, fontFamily: FONT, fontSize: size, lineHeight: 1.4, fontWeight: 700,
-    WebkitTextStroke: `${CAPTION_TUNE.outline * 2 * k}px #000`, paintOrder: "stroke fill", letterSpacing: 0,
+    WebkitTextStroke: `${CAPTION_TUNE.outline * 2 * ks}px #000`, paintOrder: "stroke fill", letterSpacing: 0,
   };
-  const s = CAPTION_TUNE.shadow * k;
+  const s = CAPTION_TUNE.shadow * ks;
   return (
     <>
       <div style={{ ...base, color: "#000", transform: `translate(${s}px, ${s}px)` }}>{word}</div>

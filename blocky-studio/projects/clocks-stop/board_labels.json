@@ -1,0 +1,722 @@
+[
+ {
+  "n": 1,
+  "id": "01_town",
+  "t": 0,
+  "dur": 1.2,
+  "line": "In this world,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 23 %"
+ },
+ {
+  "n": 2,
+  "id": "02_maxlie",
+  "t": 1.2,
+  "dur": 2.97,
+  "line": "every clock near you stops when you lie.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 3,
+  "id": "03_watches",
+  "t": 4.17,
+  "dur": 1.83,
+  "line": "You see, it's not just watches.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 4,
+  "id": "04_kclocks",
+  "t": 6,
+  "dur": 2.97,
+  "line": "It's kitchen clocks, oven clocks and phones.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 5,
+  "id": "05_teeth",
+  "t": 8.97,
+  "dur": 2.1,
+  "line": "Say you brushed your teeth when you didn't, and the",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 6,
+  "id": "06_micro",
+  "t": 11.07,
+  "dur": 2.4,
+  "line": "microwave freezes at 7:42.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_recess",
+  "t": 13.47,
+  "dur": 2.03,
+  "line": "So kids test each other at recess.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 8,
+  "id": "08_desks",
+  "t": 15.5,
+  "dur": 2.27,
+  "line": "Teachers keep a clock on every desk.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_rule",
+  "t": 17.77,
+  "dur": 1.9,
+  "line": "And there's only one rule.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 10,
+  "id": "10_tower",
+  "t": 19.67,
+  "dur": 2.57,
+  "line": "Never lie near the town clock tower.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 23 %, rising"
+ },
+ {
+  "n": 11,
+  "id": "11_years",
+  "t": 22.23,
+  "dur": 3.33,
+  "line": "It's 300 years old, and it has never stopped.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 15 %"
+ },
+ {
+  "n": 12,
+  "id": "12_notonce",
+  "t": 25.57,
+  "dur": 1.5,
+  "line": "Not once.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 13,
+  "id": "13_weird",
+  "t": 27.07,
+  "dur": 1.4,
+  "line": "But here's the weird part.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 14,
+  "id": "14_fine",
+  "t": 28.47,
+  "dur": 2.57,
+  "line": "Every time someone says the old bridge is fine,",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 15,
+  "id": "15_louder",
+  "t": 31.03,
+  "dur": 2.17,
+  "line": "the tower ticks a little louder.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 39 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_says",
+  "t": 33.2,
+  "dur": 1.2,
+  "line": "Everyone says it.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 17,
+  "id": "17_nobody",
+  "t": 34.4,
+  "dur": 1.6,
+  "line": "Nobody crosses it.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 18,
+  "id": "18_andme",
+  "t": 36,
+  "dur": 0.77,
+  "line": "And me?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 26 %"
+ },
+ {
+  "n": 19,
+  "id": "19_worst",
+  "t": 36.77,
+  "dur": 1.9,
+  "line": "I'm the worst liar in town.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 20,
+  "id": "20_cant",
+  "t": 38.67,
+  "dur": 3,
+  "line": "I can't lie about anything, not even small stuff.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 21,
+  "id": "21_soup",
+  "t": 41.67,
+  "dur": 2.8,
+  "line": "Once I told Aunt May I loved her soup,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 22,
+  "id": "22_died",
+  "t": 44.47,
+  "dur": 2.1,
+  "line": "and every clock in the house died.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 29 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "23_calling",
+  "t": 46.57,
+  "dur": 1.83,
+  "line": "So the kids started calling me Tick.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 24,
+  "id": "24_school",
+  "t": 48.4,
+  "dur": 1.47,
+  "line": "Then the whole school did.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 25,
+  "id": "25_never",
+  "t": 49.87,
+  "dur": 1.7,
+  "line": "Grandpa never laughed.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 26,
+  "id": "26_watch",
+  "t": 51.57,
+  "dur": 3.63,
+  "line": "His old silver watch has never stopped, not one time.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 27,
+  "id": "27_taps",
+  "t": 55.2,
+  "dur": 2.17,
+  "line": "He just taps it and says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 28,
+  "id": "28_truth",
+  "t": 57.37,
+  "dur": 2.47,
+  "line": "\"Truth is just time moving.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 29,
+  "id": "29_fair",
+  "t": 59.83,
+  "dur": 1.57,
+  "line": "Then came the town fair.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 30 %"
+ },
+ {
+  "n": 30,
+  "id": "30_square",
+  "t": 61.4,
+  "dur": 4.07,
+  "line": "The whole town was in the square with music, lights and corn dogs.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 31,
+  "id": "31_mayor",
+  "t": 65.47,
+  "dur": 2.37,
+  "line": "The mayor stood under the tower and smiled.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 32,
+  "id": "32_safe",
+  "t": 67.83,
+  "dur": 3.2,
+  "line": "\"Our bridge is perfectly safe,\" he said.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_stopped",
+  "t": 71.03,
+  "dur": 1.67,
+  "line": "And the tower stopped.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_notjust",
+  "t": 72.7,
+  "dur": 1.27,
+  "line": "Not just the tower.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 35,
+  "id": "35_everything",
+  "t": 73.97,
+  "dur": 0.97,
+  "line": "Everything.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 36,
+  "id": "36_birds",
+  "t": 74.93,
+  "dur": 1.7,
+  "line": "Birds froze in the air.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 37,
+  "id": "37_balloons",
+  "t": 76.63,
+  "dur": 1.63,
+  "line": "Balloons hung still.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 38,
+  "id": "38_midsmile",
+  "t": 78.27,
+  "dur": 2.3,
+  "line": "The mayor froze mid-smile.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 39,
+  "id": "39_exceptme",
+  "t": 80.57,
+  "dur": 2.4,
+  "line": "Everyone froze except me.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 40,
+  "id": "40_run",
+  "t": 82.97,
+  "dur": 3.23,
+  "line": "I ran up the tower, all three hundred stairs.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 41,
+  "id": "41_hands",
+  "t": 86.2,
+  "dur": 1.93,
+  "line": "I pushed the giant hands.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 42,
+  "id": "42_heavy",
+  "t": 88.13,
+  "dur": 0.83,
+  "line": "Too heavy.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 43,
+  "id": "43_gears",
+  "t": 88.97,
+  "dur": 1.57,
+  "line": "I cranked the gears.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 44,
+  "id": "44_stuck",
+  "t": 90.53,
+  "dur": 0.53,
+  "line": "Stuck.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 45,
+  "id": "45_bell",
+  "t": 91.07,
+  "dur": 1.2,
+  "line": "I kicked the bell.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 46,
+  "id": "46_nothing",
+  "t": 92.27,
+  "dur": 1.07,
+  "line": "Nothing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 47,
+  "id": "47_lookdown",
+  "t": 93.33,
+  "dur": 1.7,
+  "line": "Then I looked down at the bridge.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_understood",
+  "t": 95.03,
+  "dur": 1.53,
+  "line": "That's when I understood.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 49,
+  "id": "49_mayorslie",
+  "t": 96.57,
+  "dur": 2.23,
+  "line": "The tower didn't stop for the mayor's lie.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 50,
+  "id": "50_townslie",
+  "t": 98.8,
+  "dur": 3.6,
+  "line": "It stopped for the town's lie, the one everybody tells.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 51,
+  "id": "51_notfine",
+  "t": 102.4,
+  "dur": 1.43,
+  "line": "The bridge isn't fine.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 52,
+  "id": "52_neverwas",
+  "t": 103.83,
+  "dur": 1.13,
+  "line": "It never was.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 53,
+  "id": "53_onlyone",
+  "t": 104.97,
+  "dur": 4.5,
+  "line": "And I was the only one who never said it, because I couldn't.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 54,
+  "id": "54_echo",
+  "t": 109.47,
+  "dur": 1.63,
+  "line": "Truth is just time moving.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 55,
+  "id": "55_leaned",
+  "t": 111.1,
+  "dur": 2.37,
+  "line": "So I leaned out over the square and yelled.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 56,
+  "id": "56_broken",
+  "t": 113.47,
+  "dur": 2,
+  "line": "\"The bridge is broken!\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %, shake"
+ },
+ {
+  "n": 57,
+  "id": "57_tick1",
+  "t": 115.47,
+  "dur": 0.73,
+  "line": "Tick.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 58,
+  "id": "58_scared",
+  "t": 116.2,
+  "dur": 2.57,
+  "line": "\"We don't cross it because we're scared!\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 59,
+  "id": "59_tick2",
+  "t": 118.77,
+  "dur": 0.97,
+  "line": "Tick.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 60,
+  "id": "60_tick3",
+  "t": 119.73,
+  "dur": 0.77,
+  "line": "Tick.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 16 %, shake"
+ },
+ {
+  "n": 61,
+  "id": "61_hate",
+  "t": 120.5,
+  "dur": 2.43,
+  "line": "\"And I hate Aunt May's soup!\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 62,
+  "id": "62_ticks",
+  "t": 122.93,
+  "dur": 2.73,
+  "line": "Tick, tick, tick.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 33 %, shake"
+ },
+ {
+  "n": 63,
+  "id": "63_crash",
+  "t": 125.67,
+  "dur": 1.2,
+  "line": "Time crashed back.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 32 %, shake"
+ },
+ {
+  "n": 64,
+  "id": "64_float",
+  "t": 126.87,
+  "dur": 3.03,
+  "line": "Balloons floated up and birds flew off.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 25 %, rising"
+ },
+ {
+  "n": 65,
+  "id": "65_smile",
+  "t": 129.9,
+  "dur": 3.83,
+  "line": "The mayor finished his smile, then slowly stopped smiling.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 66,
+  "id": "66_silence",
+  "t": 133.73,
+  "dur": 2.63,
+  "line": "The whole square looked up at me in silence.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 67,
+  "id": "67_clap",
+  "t": 136.37,
+  "dur": 2.57,
+  "line": "Then Grandpa clapped, just once.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 68,
+  "id": "68_fixed",
+  "t": 138.93,
+  "dur": 2.93,
+  "line": "Now the bridge is fixed, and we cross it every day.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 69,
+  "id": "69_compliment",
+  "t": 141.87,
+  "dur": 2.7,
+  "line": "Kids still call me Tick, but now it's a compliment.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 70,
+  "id": "70_stillwatch",
+  "t": 144.57,
+  "dur": 3.03,
+  "line": "And Grandpa's silver watch still has never stopped.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 71,
+  "id": "71_started",
+  "t": 147.6,
+  "dur": 1.97,
+  "line": "Turns out it never started.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 72,
+  "id": "72_wearing",
+  "t": 149.57,
+  "dur": 2.3,
+  "line": "He just likes wearing it.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ }
+]
